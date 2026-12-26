@@ -10,13 +10,13 @@ Hands-on AI governance labs by **Sira Camara** — control mapping, bias audits,
 
 ---
 
-## Lab 6 - Control Mapping
+## Lab 1 - Control Mapping
 
 Mapped AI governance requirements to existing controls and found **0 of 6 fully covered**. The lab shows where coverage breaks and what must be added.
 
 [Read the Lab 6 PDF](lab-6-control-mapping-sira.pdf)
 
-## Lab 25 - NYC Bias Audit
+## Lab 2 - NYC Bias Audit
 
 Audited a hiring tool for bias-audit gaps under NYC requirements. **Recommendation: pause NYC use** until the gaps are closed and the audit is defensible.
 
